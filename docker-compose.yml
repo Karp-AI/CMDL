@@ -1,0 +1,14 @@
+services:
+  clock:
+    build: .
+    command: python clock.py
+    volumes:
+      - ./logs:/app/logs
+
+  dashboard:
+    build: .
+    command: python dashboard.py
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./logs:/app/logs

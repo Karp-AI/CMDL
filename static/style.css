@@ -1,0 +1,56 @@
+/* === GLOBAL === */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0f0f0f;
+    color: #e6e6e6;
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* === CARD === */
+.card {
+    background: #1a1a1a;
+    padding: 35px 45px;
+    border-radius: 14px;
+    box-shadow:
+        0 0 10px rgba(0, 140, 255, 0.4),
+        inset 0 0 6px rgba(255, 255, 255, 0.03);
+    text-align: center;
+    width: 350px;
+    border: 1px solid rgba(0, 140, 255, 0.3);
+}
+
+/* === HEADER === */
+.card h1 {
+    color: #4fa3f7;
+    margin-top: 0;
+    margin-bottom: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* === TEXT === */
+.card p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* === STRONG LABELS === */
+.card p strong {
+    color: #76c6ff;
+}
+
+/* === ANIMATION: subtle glow === */
+.card {
+    animation: softGlow 6s ease-in-out infinite;
+}
+
+@keyframes softGlow {
+    0% { box-shadow: 0 0 12px rgba(0, 140, 255, 0.3); }
+    50% { box-shadow: 0 0 20px rgba(0, 140, 255, 0.7); }
+    100% { box-shadow: 0 0 12px rgba(0, 140, 255, 0.3); }
+}
